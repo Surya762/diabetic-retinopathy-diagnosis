@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.db
+*.h5
+uploads/
+test_images/
+.env
+*.zip
+logs/
+checkpoints/
